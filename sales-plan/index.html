@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>27S1 Sales Plan</title>
+<style>
+:root {
+  --brown:#78350f; --brown-light:#92400e; --amber:#b45309; --amber-light:#f59e0b; --gold:#d97706;
+  --warm-bg:#fffbeb; --warm-card:#fef3c7; --cream:#fff7ed;
+  --white:#fff; --gray-50:#fafaf9; --gray-100:#f5f5f4; --gray-200:#e7e5e4; --gray-300:#d6d3d1;
+  --gray-400:#a8a29e; --gray-600:#57534e; --gray-700:#44403c; --gray-800:#292524; --gray-900:#1c1917;
+  --red:#dc2626; --red-light:#fef2f2; --green:#059669; --green-light:#ecfdf5;
+  --blue:#2563eb; --blue-light:#eff6ff; --purple:#7c3aed; --purple-light:#f5f3ff;
+  --shadow-sm:0 1px 2px rgba(0,0,0,.05); --shadow:0 1px 3px rgba(0,0,0,.1),0 1px 2px rgba(0,0,0,.06);
+  --shadow-md:0 4px 6px rgba(0,0,0,.07),0 2px 4px rgba(0,0,0,.06);
+  --shadow-lg:0 10px 15px rgba(0,0,0,.1),0 4px 6px rgba(0,0,0,.05);
+  --radius:8px; --radius-lg:12px; --radius-xl:16px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:var(--gray-100);color:var(--gray-800);line-height:1.75;font-size:15px
+}
+
+.cover{
+  background:linear-gradient(135deg,#92400e 0%,#b45309 40%,#d97706 100%);color:#fff;
+  padding:80px 40px 60px;text-align:center;position:relative;overflow:hidden
+}
+.cover::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at 30% 50%,rgba(255,255,255,.08) 0%,transparent 60%),
+              radial-gradient(ellipse at 70% 20%,rgba(253,230,138,.12) 0%,transparent 50%)
+}
+.cover *{position:relative;z-index:1}
+.cover .tag{display:inline-block;background:rgba(255,255,255,.18);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.25);padding:5px 16px;border-radius:20px;font-size:13px;letter-spacing:.08em;margin-bottom:28px}
+.cover h1{font-size:48px;font-weight:800;letter-spacing:-.02em;line-height:1.2;margin-bottom:12px;text-shadow:0 2px 8px rgba(0,0,0,.2)}
+.cover .subtitle{font-size:20px;font-weight:400;opacity:.9;margin-bottom:8px}
+.cover .meta{display:flex;justify-content:center;gap:32px;font-size:13px;opacity:.75;flex-wrap:wrap;margin-top:24px}
+.cover .meta span{display:flex;align-items:center;gap:6px}
+
+.container{max-width:860px;margin:0 auto;padding:32px 24px 80px}
+
+.section{background:var(--white);border-radius:var(--radius-xl);padding:40px;margin-bottom:24px;box-shadow:var(--shadow);border:1px solid var(--gray-200)}
+.section h2{font-size:26px;font-weight:700;color:var(--brown);margin-bottom:8px;display:flex;align-items:center;gap:10px}
+.section h2 .icon{font-size:28px}
+.section .section-desc{color:var(--gray-600);font-size:14px;margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid var(--gray-200)}
+.section h3{font-size:18px;font-weight:700;color:var(--brown-light);margin:32px 0 12px}
+.section h3:first-of-type{margin-top:0}
+
+table{width:100%;border-collapse:collapse;margin:16px 0 24px;font-size:14px}
+thead th{background:var(--warm-bg);color:var(--brown);font-weight:700;padding:12px 16px;text-align:left;border-bottom:2px solid var(--amber-light);font-size:13px;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+tbody td{padding:12px 16px;border-bottom:1px solid var(--gray-200);vertical-align:top}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--cream)}
+
+.timeline{margin:24px 0;position:relative}
+.timeline::before{content:'';position:absolute;left:24px;top:0;bottom:0;width:3px;background:linear-gradient(to bottom,var(--amber-light),#fde68a);border-radius:2px}
+.tl-step{position:relative;padding-left:64px;margin-bottom:32px}
+.tl-step:last-child{margin-bottom:0}
+.tl-step .dot{position:absolute;left:10px;top:4px;width:32px;height:32px;border-radius:50%;background:var(--brown);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;z-index:1;box-shadow:0 0 0 6px var(--warm-bg)}
+.tl-step .time-badge{display:inline-block;background:var(--amber-light);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:12px;margin-bottom:6px}
+.tl-step h4{font-size:17px;font-weight:700;color:var(--brown);margin-bottom:6px}
+.tl-step p{font-size:14px;color:var(--gray-700)}
+
+.flow{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0;align-items:flex-start}
+.flow-step{flex:1;min-width:120px;background:var(--cream);border-radius:var(--radius-lg);padding:20px 16px;text-align:center;position:relative}
+.flow-step .fs-num{width:28px;height:28px;background:var(--brown);color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-bottom:8px}
+.flow-step .fs-who{font-size:11px;color:var(--amber);font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+.flow-step .fs-act{font-size:14px;font-weight:600;color:var(--gray-800)}
+.flow-step .fs-time{font-size:11px;color:var(--gray-400);margin-top:4px}
+.flow-step.highlight-step{background:#fef3c7;border:2px solid #f59e0b}
+.flow-arrow{display:flex;align-items:center;font-size:20px;color:var(--amber-light);flex-shrink:0;padding-top:20px}
+
+.alert{border-radius:var(--radius-lg);padding:20px 24px;margin:20px 0;font-size:14px;line-height:1.8;display:flex;gap:12px}
+.alert .alert-icon{font-size:20px;flex-shrink:0}
+.alert.danger{background:var(--red-light);border:1px solid #fecaca;color:#7f1d1d}
+.alert.success{background:var(--green-light);border:1px solid #a7f3d0;color:#065f46}
+.alert.info{background:var(--blue-light);border:1px solid #bfdbfe;color:#1e3a5f}
+.alert.warn{background:var(--warm-bg);border:1px solid #fde68a;color:#78350f}
+.alert.purple{background:var(--purple-light);border:1px solid #ddd6fe;color:#3b0764}
+
+.model-cards{display:flex;gap:20px;flex-wrap:wrap;margin:24px 0}
+.model-card{flex:1;min-width:200px;background:var(--warm-bg);border:1px solid #fde68a;border-radius:var(--radius-lg);padding:24px;text-align:center}
+.model-card .role{font-size:22px;font-weight:700;color:var(--brown);margin-bottom:4px}
+.model-card .want{font-size:13px;color:var(--gray-600);margin:12px 0 8px;text-transform:uppercase;letter-spacing:.06em}
+.model-card .item{font-size:13px;color:var(--gray-700);padding:3px 0}
+.model-card.lead{background:linear-gradient(135deg,#fef3c7,#fde68a);border-color:var(--amber-light)}
+
+.script-card{background:var(--warm-bg);border:1px solid #fde68a;border-radius:var(--radius-lg);padding:24px;margin:20px 0}
+.script-card .scene-tag{display:inline-block;background:var(--brown);color:#fff;font-size:12px;font-weight:700;padding:4px 14px;border-radius:14px;margin-bottom:12px}
+.script-card .scene-tag.red{background:var(--red)}
+.script-card .context{font-size:13px;color:var(--gray-600);margin-bottom:12px;font-style:italic}
+.script-card .script-box{background:var(--white);border-left:4px solid var(--amber-light);border-radius:0 var(--radius) var(--radius) 0;padding:16px 20px;font-size:14px;line-height:1.9;color:var(--gray-800)}
+.script-card .script-box .who{display:inline-block;background:var(--amber-light);color:#fff;font-size:11px;padding:2px 8px;border-radius:8px;margin-bottom:8px;font-weight:600}
+.script-card .copy-hint{font-size:11px;color:var(--gray-400);margin-top:8px;text-align:right}
+
+.red-line{border:3px solid var(--red);border-radius:var(--radius-xl);padding:36px;margin:20px 0;position:relative;background:var(--white)}
+.red-line::before{content:'⛔ 执行红线';position:absolute;top:-14px;left:24px;background:var(--red);color:#fff;font-size:13px;font-weight:800;padding:4px 20px;border-radius:10px;letter-spacing:.06em}
+.red-line .rl-item{display:flex;align-items:flex-start;gap:12px;padding:14px 0;border-bottom:1px solid var(--gray-100);font-size:14px}
+.red-line .rl-item:last-child{border-bottom:none}
+.red-line .rl-num{width:28px;height:28px;background:var(--red);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;flex-shrink:0}
+.red-line .rl-consequence{color:var(--red);font-weight:700}
+
+.checklist{list-style:none;margin:16px 0}
+.checklist li{padding:10px 16px 10px 36px;position:relative;border-bottom:1px solid var(--gray-100);font-size:14px}
+.checklist li::before{content:'☐';position:absolute;left:8px;color:var(--amber-light);font-size:16px;font-weight:700}
+
+.compare-table td:first-child{background:var(--gray-50);font-weight:600;white-space:nowrap;color:var(--brown)}
+.compare-table .old{color:var(--gray-400)}
+.compare-table .new{color:var(--green);font-weight:700}
+
+.badge{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:8px;vertical-align:middle;margin:0 2px}
+.badge.red{background:#fecaca;color:#991b1b}
+.badge.green{background:#a7f3d0;color:#065f46}
+.badge.amber{background:#fde68a;color:#78350f}
+.badge.blue{background:#bfdbfe;color:#1e3a5f}
+.badge.purple{background:#ddd6fe;color:#5b21b6}
+.highlight{background:linear-gradient(180deg,transparent 60%,#fde68a 60%);padding:0 2px}
+strong{color:var(--brown)}
+
+.sidebar{position:fixed;right:max(16px,calc((100vw - 860px)/2 - 180px));top:50%;transform:translateY(-50%);z-index:100;display:flex;flex-direction:column;gap:2px;max-height:70vh;overflow-y:auto}
+.sidebar a{display:block;font-size:11px;color:var(--gray-400);text-decoration:none;padding:5px 10px;border-radius:6px;white-space:nowrap;transition:all .15s;border-left:2px solid transparent}
+.sidebar a:hover{color:var(--brown);background:var(--warm-bg);border-left-color:var(--amber-light)}
+.sidebar a.active{color:var(--brown);font-weight:700;background:var(--warm-bg);border-left-color:var(--brown)}
+
+@media(max-width:1200px){.sidebar{display:none}}
+@media(max-width:640px){
+  .cover h1{font-size:28px}
+  .cover .subtitle{font-size:15px}
+  .section{padding:24px 16px}
+  .flow{flex-direction:column}
+  .flow-arrow{transform:rotate(90deg);justify-content:center;padding-top:0}
+  .model-cards{flex-direction:column}
+}
+@media print{
+  body{background:#fff;font-size:13px}
+  .cover{padding:40px 30px 30px}
+  .cover h1{font-size:32px}
+  .container{max-width:100%;padding:0}
+  .section{box-shadow:none;border:1px solid #ddd;break-inside:avoid;padding:28px;margin-bottom:16px}
+}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="tag">兰奉诺组 · 澳新团队 · 27S1</div>
+  <h1>27S1 Sales Plan</h1>
+  <div class="subtitle">蓄客 → 锁客 → 爆发 → 全程管控</div>
+  <div class="meta">
+    <span>📅 2026-07-28</span>
+    <span>📌 V1.0</span>
+    <span>🎯 目标学期: 2027 Semester 1</span>
+  </div>
+</div>
+
+<div class="container">
+
+<nav class="sidebar">
+  <a href="#overview">📊 核心指标</a>
+  <a href="#phase1">🌱 一、蓄客期</a>
+  <a href="#phase2">🔒 二、锁客期</a>
+  <a href="#phase3">🚀 三、爆发期</a>
+  <a href="#phase4">🔄 四、贯穿全程</a>
+  <a href="#mgmt">📋 五、过程管理</a>
+  <a href="#redlines">⛔ 六、执行红线</a>
+  <a href="#compare">🔄 26S2→27S1</a>
+  <a href="#quick-ref">🗂 速查卡</a>
+</nav>
+
+<!-- ══════ 核心指标 ══════ -->
+<div class="section" id="overview" style="border-left:4px solid var(--brown)">
+  <h2><span class="icon">📊</span> 核心指标总览</h2>
+  <div class="section-desc"><strong>27S1 所有量化目标一页看完。每项指标对应检查频率和负责人。</strong></div>
+
+  <table>
+    <thead><tr><th>核心指标</th><th>目标值</th><th>检查频率</th><th>管理维度</th></tr></thead>
+    <tbody>
+      <tr><td><strong>非渠道老带新占比（首月新客）</strong></td><td><span class="badge green">≥ 30%</span></td><td>每周</td><td>顾问运营动作</td></tr>
+      <tr><td><strong>非渠道老带新700活动参与老生数</strong></td><td><span class="badge green">≥ 60人</span></td><td>每周</td><td>老生回访机制</td></tr>
+      <tr><td><strong>老生续租率</strong></td><td><span class="badge green">≥ 65%</span></td><td>每周</td><td>顾问运营动作</td></tr>
+      <tr><td><strong>人均日获客量</strong></td><td><span class="badge green">≥ 3条有效咨询</span></td><td>每日</td><td>三平台发布+回复+获客量</td></tr>
+      <tr><td><strong>撞单转化率</strong></td><td><span class="badge green">≥ 70%</span></td><td>每周</td><td>撞单商机</td></tr>
+      <tr><td><strong>顾问区域房源掌握度</strong></td><td><span class="badge green">≥ 80%</span></td><td>每2周</td><td>房源认知</td></tr>
+      <tr><td><strong>换房锁客率</strong></td><td><span class="badge green">≥ 50%</span></td><td>每周</td><td>老生回访</td></tr>
+      <tr><td><strong>首月新客中老带新占比</strong></td><td><span class="badge green">≥ 20%</span></td><td>每月</td><td>渠道管理</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ══════ 一、蓄客期 ══════ -->
+<div class="section" id="phase1" style="border-left:4px solid var(--green)">
+  <h2><span class="icon">🌱</span> 一、蓄客期（开放前2个月）— 抢源头</h2>
+  <div class="section-desc"><strong>在房源开放前2个月，完成校园大使网络和老带新体系的搭建。源头的质量决定后面的转化上限。</strong></div>
+
+  <h3>1.1 校园大使规模化招募</h3>
+  <table>
+    <thead><tr><th>要素</th><th>内容</th></tr></thead>
+    <tbody>
+      <tr><td><strong>招募对象</strong></td><td>现有老生群体（高满意度/活跃型优先）</td></tr>
+      <tr><td><strong>激励政策</strong></td><td><span class="highlight">阶梯激励（推荐量 + 成单量双维度）</span>——推荐越多，单笔奖励越高</td></tr>
+      <tr><td><strong>覆盖目标</strong></td><td>快速覆盖目标城市/院校，建立校园渗透网络</td></tr>
+      <tr><td><strong>27S1目标</strong></td><td>大使总数 ≥ 上期1.2倍</td></tr>
+      <tr><td><strong>考核方式</strong></td><td>按推荐量、成单量、活跃度三维度月度评级</td></tr>
+    </tbody>
+  </table>
+
+  <h3>1.2 老带新全面启动 <span class="badge amber">核心锁客动作</span></h3>
+
+  <div class="model-cards">
+    <div class="model-card lead">
+      <div class="role">💰 700元</div>
+      <div class="want">老生最高获700元奖励</div>
+      <div class="item">推荐成功签约即奖</div>
+      <div class="item">阶梯制：推荐越多奖金越高</div>
+    </div>
+    <div class="model-card">
+      <div class="role">🎯 非渠道聚焦</div>
+      <div class="want">核心逻辑</div>
+      <div class="item">老生身边同学/学弟学妹</div>
+      <div class="item">信任圈层转化率 >> 公域</div>
+    </div>
+    <div class="model-card">
+      <div class="role">🔄 口碑裂变</div>
+      <div class="want">裂变路径</div>
+      <div class="item">朋友圈/小红书/微信群</div>
+      <div class="item">真实入住体验 → 信任背书</div>
+    </div>
+  </div>
+
+  <div class="script-card">
+    <span class="scene-tag">老带新700活动规则</span>
+    <div class="script-box">
+      <strong>对老生：</strong>推荐新生成功签约，最高获 <strong>700元现金奖励</strong>（阶梯制：第1单300元、第2单追加200元、第3单追加200元）。老生续租同样享受老带新优惠。<br><br>
+      <strong>对新生：</strong>通过老生推荐签约，同步享受签约优惠（如免申请费/首周折扣）。<br><br>
+      <strong>关键动作：</strong>建立专属老带新社群，每周推送活动进度播报、发放入住福利（如床品券/搬家补贴），维持活跃度。
+    </div>
+  </div>
+
+  <div class="alert success">
+    <span class="alert-icon">🎯</span>
+    <div><strong>目标：</strong>首月新客中非渠道老带新占比 <strong>≥ 20%</strong>。非渠道老带新贡献首月订单 <strong>≥ 30%</strong>。</div>
+  </div>
+</div>
+
+<!-- ══════ 二、锁客期 ══════ -->
+<div class="section" id="phase2" style="border-left:4px solid var(--amber)">
+  <h2><span class="icon">🔒</span> 二、锁客期（开放前1个月）— 锁存量</h2>
+  <div class="section-desc"><strong>房源开放前的最后一个月。核心：把已有的存量商机全部锁住。</strong></div>
+
+  <h3>2.1 老生成单商机精准回访</h3>
+  <table>
+    <thead><tr><th>客户类型</th><th>策略</th><th>动作</th></tr></thead>
+    <tbody>
+      <tr><td><strong>续租型</strong></td><td>引导去前台办理</td><td>顺带邀约种草/入住实拍活动，增加资源积累</td></tr>
+      <tr><td><strong>换房型</strong></td><td>推"老生返现+优先抢房权"</td><td><span class="highlight">促使其提前下单锁定意向</span> — 目标锁客率 ≥ 50%</td></tr>
+    </tbody>
+  </table>
+
+  <div class="alert warn">
+    <span class="alert-icon">📌</span>
+    <div><strong>回访铁律：</strong>至少房源激活 <strong>2次</strong> + <strong>1次</strong>排队抢房提醒。触达节奏：开放前30天首次激活 → 开放前14天二次激活 → 开放前3天排队提醒。</div>
+  </div>
+
+  <h3>2.2 非渠道老带新700活动全面铺开</h3>
+  <div class="timeline">
+    <div class="tl-step">
+      <div class="dot">1</div>
+      <span class="time-badge">开放前45天</span>
+      <h4>预热启动</h4>
+      <p>私信触达所有老生 + 社群公告 + 朋友圈刷屏。话术核心：<strong>"最高拿700元，推荐同学就是顺手的事"</strong></p>
+    </div>
+    <div class="tl-step">
+      <div class="dot">2</div>
+      <span class="time-badge">开放前30天</span>
+      <h4>案例轰炸</h4>
+      <p>每天发布老生真实案例：入住前后对比、居住体验分享、带看房vlog。降低新客决策焦虑。<strong>重点人群：住满1年以上的高满意度老生。</strong></p>
+    </div>
+    <div class="tl-step">
+      <div class="dot">3</div>
+      <span class="time-badge">开放前15天</span>
+      <h4>分层运营</h4>
+      <p>老生端分层：活跃型→直接邀约推荐；沉默型→先激活再邀约。新生端重点：未定校/跨城犹豫客群，强调<strong>"学长学姐都在住，信得过"</strong></p>
+    </div>
+  </div>
+</div>
+
+<!-- ══════ 三、爆发期 ══════ -->
+<div class="section" id="phase3" style="border-left:4px solid var(--red)">
+  <h2><span class="icon">🚀</span> 三、爆发期（开放后2-4周）— 拼执行</h2>
+  <div class="section-desc"><strong>房源开放后的2-4周是黄金窗口。这一阶段的执行力直接决定学期业绩。</strong></div>
+
+  <h3>3.1 成单案例分析与培训</h3>
+  <table>
+    <thead><tr><th>培训项</th><th>频率</th><th>内容</th></tr></thead>
+    <tbody>
+      <tr><td><strong>销冠案例拆解</strong></td><td>每周1次</td><td>成单节奏 / 异议处理 / 逼单话术，全组拆解学习</td></tr>
+      <tr><td><strong>角色扮演模拟</strong></td><td>每周1次</td><td>针对不同区域社会房源特点，1V1角色扮演</td></tr>
+      <tr><td><strong>弱势区域专项培训</strong></td><td>每2周1次</td><td>珀斯、阿德莱德社会房源专项突破</td></tr>
+      <tr><td><strong>700邀约话术演练</strong></td><td>新增模块</td><td>覆盖老生不愿推荐、新生对奖励感知不强等异议场景</td></tr>
+      <tr><td><strong>卖点快闪培训</strong></td><td>每2周1次</td><td>30分钟"公寓楼卖点"培训 + 一页卖点卡 + 随机抽考</td></tr>
+    </tbody>
+  </table>
+
+  <h3>3.2 三平台每日获客硬性管控</h3>
+  <div class="model-cards">
+    <div class="model-card">
+      <div class="role">📕 小红书</div>
+      <div class="want">重点考核平台</div>
+      <div class="item">每日必发1条</div>
+      <div class="item">内容轮换：房源/价格/答疑/城市介绍/实拍</div>
+      <div class="item">2小时内回复私信</div>
+      <div class="item">统计获客量及来源</div>
+    </div>
+    <div class="model-card">
+      <div class="role">🎵 抖音</div>
+      <div class="want">辅助平台</div>
+      <div class="item">每日必发1条</div>
+      <div class="item">侧重短视频展示</div>
+      <div class="item">房源实拍+学生采访</div>
+    </div>
+    <div class="model-card">
+      <div class="role">📺 视频号</div>
+      <div class="want">辅助平台</div>
+      <div class="item">每日必发1条</div>
+      <div class="item">侧重长内容+答疑</div>
+      <div class="item">朋友圈转发联动</div>
+    </div>
+  </div>
+
+  <div class="alert warn">
+    <span class="alert-icon">🔴</span>
+    <div><strong>三条铁律：</strong>每天发、每天看、每天回。<strong>小红书作为重点考核平台</strong>（渠道商机下滑严重）。目标：人均日获客 ≥ 3条有效咨询。</div>
+  </div>
+</div>
+
+<!-- ══════ 四、贯穿全程 ══════ -->
+<div class="section" id="phase4" style="border-left:4px solid var(--purple)">
+  <h2><span class="icon">🔄</span> 四、贯穿全程 — 竞争与资源管理</h2>
+
+  <h3>4.1 资源盘点与数字化通单</h3>
+  <div class="flow">
+    <div class="flow-step"><div class="fs-num">1</div><div class="fs-act">每周更新房源表</div><div class="fs-time">价格/楼层/配套/实拍图</div></div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step"><div class="fs-num">2</div><div class="fs-act">数字化工具一键生成</div><div class="fs-time">对比图+个性化推荐方案</div></div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step highlight-step"><div class="fs-num">3</div><div class="fs-act">通单三件套</div><div class="fs-time">房源截图+实拍视频+同城价格对比表</div></div>
+  </div>
+
+  <h3>4.2 撞单商机快速响应</h3>
+  <div class="script-card">
+    <span class="scene-tag red">撞单标准化流程</span>
+    <div class="script-box">
+      <strong>三步走：</strong><br>
+      ① 撞单的主动发起<strong>价格战</strong>（返现/赠品/老带新组合包）<br>
+      ② 标记【<strong>特优级</strong>】商机，重点跟进<br>
+      ③ 组合优惠大力push下单 —— <strong>24小时内出方案</strong><br><br>
+      <span class="who">🎯 目标</span> 撞单订单全部拿下，转化率 ≥ 70%
+    </div>
+  </div>
+
+  <h3>4.3 SPY竞对常态化</h3>
+  <table>
+    <thead><tr><th>动作</th><th>频率</th><th>产出</th></tr></thead>
+    <tbody>
+      <tr><td>竞对调研</td><td>每周1次</td><td>话术/主推房源/价格策略/返现力度</td></tr>
+      <tr><td>标准应答库</td><td>持续更新</td><td>针对"XX家比你们便宜"等引钻问题，形成标准应答</td></tr>
+      <tr><td>动态调整</td><td>按需</td><td>根据竞对策略动态调整我方返现力度与话术</td></tr>
+    </tbody>
+  </table>
+
+  <h3>4.4 弱势区域专项培训</h3>
+  <div class="alert purple">
+    <span class="alert-icon">🎓</span>
+    <div><strong>珀斯、阿德莱德社会房源</strong>为弱势区域。每2周1次专项培训：区域特点 + 房源卖点 + 异议处理。<br>
+    <strong>考核方式：</strong>随机抽问 + 模拟推荐场景。卖点卡一页讲清楚：位置/交通/性价比/安全性/适合人群。</div>
+  </div>
+</div>
+
+<!-- ══════ 五、过程管理 ══════ -->
+<div class="section" id="mgmt">
+  <h2><span class="icon">📋</span> 五、过程管理保障机制</h2>
+  <div class="section-desc"><strong>每个管理维度都有明确的检查频率。不依赖人的自觉，靠机制保证执行。</strong></div>
+
+  <table>
+    <thead><tr><th>管理维度</th><th>具体内容</th><th>检查频率</th></tr></thead>
+    <tbody>
+      <tr><td><strong>顾问运营动作</strong></td><td>每日工作内容完成度（发帖/回复/回访/跟单）</td><td><span class="badge amber">每日</span></td></tr>
+      <tr><td><strong>老生回访机制</strong></td><td>每人至少2电+1私信，记录跟进状态</td><td><span class="badge amber">每日</span></td></tr>
+      <tr><td><strong>三平台获客</strong></td><td>小红书/抖音/视频号发布数+回复数+获客量</td><td><span class="badge amber">每日</span></td></tr>
+      <tr><td><strong>撞单商机</strong></td><td>撞单是否24小时内出方案，标记特优级</td><td><span class="badge blue">当日</span></td></tr>
+      <tr><td><strong>700邀约</strong></td><td>每人每周至少触达15位老生进行活动邀约</td><td><span class="badge blue">每周</span></td></tr>
+      <tr><td><strong>话术能力</strong></td><td>1V1角色扮演+弱势区域专项培训</td><td><span class="badge blue">每周</span></td></tr>
+      <tr><td><strong>竞对动态</strong></td><td>《竞对动态简报》群内共享</td><td><span class="badge blue">每周</span></td></tr>
+      <tr><td><strong>房源认知</strong></td><td>卖点随机抽考，模拟推荐场景</td><td><span class="badge purple">每2周</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ══════ 六、执行红线 ══════ -->
+<div class="section" id="redlines">
+  <h2><span class="icon">⛔</span> 六、执行红线（管理底线）</h2>
+  <div class="section-desc"><strong>以下四条为不可触碰的管理红线。违者主管面谈。</strong></div>
+
+  <div class="red-line">
+    <div class="rl-item">
+      <div class="rl-num">1</div>
+      <div><strong>小红书当日未发</strong> = <span class="rl-consequence">当日考核不通过</span>（重点抓）</div>
+    </div>
+    <div class="rl-item">
+      <div class="rl-num">2</div>
+      <div><strong>老生回访未完成</strong> = <span class="rl-consequence">加班补完才能下班</span></div>
+    </div>
+    <div class="rl-item">
+      <div class="rl-num">3</div>
+      <div><strong>撞单商机超24小时未跟进</strong> = <span class="rl-consequence">主管面谈</span></div>
+    </div>
+    <div class="rl-item">
+      <div class="rl-num">4</div>
+      <div><strong>非渠道老带新700活动周邀约未达标（<15人）</strong> = <span class="rl-consequence">周末补足方可休息</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════ 七、26S2 vs 27S1 ══════ -->
+<div class="section" id="compare">
+  <h2><span class="icon">🔄</span> 七、26S2 → 27S1 核心变化</h2>
+
+  <table class="compare-table">
+    <thead><tr><th>维度</th><th class="old">26S2 打法</th><th class="new">27S1 优化方向</th></tr></thead>
+    <tbody>
+      <tr><td><strong>锁客抓手</strong></td><td class="old">66抵1000</td><td class="new">非渠道老带新最高700元（信任裂变）</td></tr>
+      <tr><td><strong>客户来源侧重</strong></td><td class="old">公域投放+老带新并行</td><td class="new">聚焦非渠道客户，深挖老生社交圈</td></tr>
+      <tr><td><strong>利益驱动</strong></td><td class="old">1000元优惠（前置锁客）</td><td class="new">700元现金奖励（精准裂变）</td></tr>
+      <tr><td><strong>邀约强度</strong></td><td class="old">每周触达10位老生</td><td class="new">提升至15位/周（因有现金激励，顾问意愿更强）</td></tr>
+      <tr><td><strong>话术重心</strong></td><td class="old">66抵1000+房源对比</td><td class="new">老带新700邀约+真实案例背书</td></tr>
+    </tbody>
+  </table>
+
+  <div class="alert info" style="margin-top:20px">
+    <span class="alert-icon">💡</span>
+    <div><strong>一句话：</strong>从「用优惠锁客」升级为「用信任裂变」。700元现金激励撬动老生社交圈，转化率比公域投放高3-5倍。</div>
+  </div>
+</div>
+
+<!-- ══════ 速查卡 ══════ -->
+<div class="section" id="quick-ref" style="border-left:4px solid var(--brown)">
+  <h2><span class="icon">🗂</span> 速查卡</h2>
+
+  <table>
+    <thead><tr><th>阶段</th><th>时间</th><th>核心动作</th><th>关键目标</th></tr></thead>
+    <tbody>
+      <tr><td>🌱 蓄客期</td><td>开放前2个月</td><td>校园大使招募 + 老带新700启动</td><td>大使 ≥ 1.2倍；首月老带新 ≥ 20%</td></tr>
+      <tr><td>🔒 锁客期</td><td>开放前1个月</td><td>老生回访激活 + 案例轰炸 + 分层运营</td><td>换房锁客率 ≥ 50%；700参与 ≥ 60人</td></tr>
+      <tr><td>🚀 爆发期</td><td>开放后2-4周</td><td>销冠案例培训 + 三平台每日获客</td><td>人均日获客 ≥ 3条；撞单转化 ≥ 70%</td></tr>
+      <tr><td>🔄 贯穿全程</td><td>全过程</td><td>数字化通单 + 撞单24h响应 + SPY竞对</td><td>房源掌握度 ≥ 80%；续租率 ≥ 65%</td></tr>
+      <tr><td>⛔ 执行红线</td><td>全过程</td><td>小红书必发 / 回访必完 / 撞单必跟 / 邀约必达</td><td>违者面谈/加班/周末补足</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div style="text-align:center;padding:40px 0 20px;color:var(--gray-400);font-size:12px">
+  <p>兰奉诺组 · 澳新团队 · 27S1 Sales Plan · 仅供内部参考</p>
+  <p style="margin-top:4px">更新于 2026-07-28</p>
+</div>
+
+</div>
+</body>
+</html>
