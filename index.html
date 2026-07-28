@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>兰奉诺组 27S1 打法</title>
+<title>范文轩 27S1 打法</title>
 <style>
 :root {
   --brown:#78350f; --brown-light:#92400e; --amber:#b45309; --amber-light:#f59e0b; --gold:#d97706;
@@ -19,41 +19,27 @@
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
-  background:var(--gray-100);color:var(--gray-800);line-height:1.75;font-size:15px
-}
-.cover{
-  background:linear-gradient(135deg,#1e3a5f 0%,#2563eb 40%,#3b82f6 100%);color:#fff;
-  padding:80px 40px 60px;text-align:center;position:relative;overflow:hidden
-}
-.cover::before{
-  content:'';position:absolute;inset:0;
-  background:radial-gradient(ellipse at 30% 50%,rgba(255,255,255,.08) 0%,transparent 60%),
-              radial-gradient(ellipse at 70% 20%,rgba(147,197,253,.12) 0%,transparent 50%)
-}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--gray-100);color:var(--gray-800);line-height:1.75;font-size:15px}
+.cover{background:linear-gradient(135deg,#1e3a5f 0%,#2563eb 40%,#3b82f6 100%);color:#fff;padding:80px 40px 60px;text-align:center;position:relative;overflow:hidden}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(255,255,255,.08) 0%,transparent 60%),radial-gradient(ellipse at 70% 20%,rgba(147,197,253,.12) 0%,transparent 50%)}
 .cover *{position:relative;z-index:1}
 .cover .tag{display:inline-block;background:rgba(255,255,255,.18);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.25);padding:5px 16px;border-radius:20px;font-size:13px;letter-spacing:.08em;margin-bottom:28px}
 .cover h1{font-size:48px;font-weight:800;letter-spacing:-.02em;line-height:1.2;margin-bottom:12px;text-shadow:0 2px 8px rgba(0,0,0,.2)}
 .cover .subtitle{font-size:20px;font-weight:400;opacity:.9;margin-bottom:8px}
 .cover .meta{display:flex;justify-content:center;gap:32px;font-size:13px;opacity:.75;flex-wrap:wrap;margin-top:24px}
 .cover .meta span{display:flex;align-items:center;gap:6px}
-
 .container{max-width:860px;margin:0 auto;padding:32px 24px 80px}
-
 .section{background:var(--white);border-radius:var(--radius-xl);padding:40px;margin-bottom:24px;box-shadow:var(--shadow);border:1px solid var(--gray-200)}
 .section h2{font-size:26px;font-weight:700;color:var(--blue);margin-bottom:8px;display:flex;align-items:center;gap:10px}
 .section h2 .icon{font-size:28px}
 .section .section-desc{color:var(--gray-600);font-size:14px;margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid var(--gray-200)}
 .section h3{font-size:18px;font-weight:700;color:#1e40af;margin:32px 0 12px}
 .section h3:first-of-type{margin-top:0}
-
 table{width:100%;border-collapse:collapse;margin:16px 0 24px;font-size:14px}
 thead th{background:var(--blue-light);color:#1e3a5f;font-weight:700;padding:12px 16px;text-align:left;border-bottom:2px solid #93c5fd;font-size:13px;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
 tbody td{padding:12px 16px;border-bottom:1px solid var(--gray-200);vertical-align:top}
 tbody tr:last-child td{border-bottom:none}
 tbody tr:hover{background:#eff6ff}
-
 .timeline{margin:24px 0;position:relative}
 .timeline::before{content:'';position:absolute;left:24px;top:0;bottom:0;width:3px;background:linear-gradient(to bottom,#3b82f6,#93c5fd);border-radius:2px}
 .tl-step{position:relative;padding-left:64px;margin-bottom:32px}
@@ -62,16 +48,6 @@ tbody tr:hover{background:#eff6ff}
 .tl-step .time-badge{display:inline-block;background:#3b82f6;color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:12px;margin-bottom:6px}
 .tl-step h4{font-size:17px;font-weight:700;color:#1e3a5f;margin-bottom:6px}
 .tl-step p{font-size:14px;color:var(--gray-700)}
-
-.script-card{background:var(--blue-light);border:1px solid #bfdbfe;border-radius:var(--radius-lg);padding:24px;margin:20px 0;position:relative}
-.script-card .scene-tag{display:inline-block;background:#1e40af;color:#fff;font-size:12px;font-weight:700;padding:4px 14px;border-radius:14px;margin-bottom:12px}
-.script-card .scene-tag.green{background:var(--green)}
-.script-card .scene-tag.amber{background:var(--amber)}
-.script-card .context{font-size:13px;color:var(--gray-600);margin-bottom:12px;font-style:italic}
-.script-card .script-box{background:var(--white);border-left:4px solid #3b82f6;border-radius:0 var(--radius) var(--radius) 0;padding:16px 20px;font-size:14px;line-height:1.9;color:var(--gray-800);position:relative}
-.script-card .script-box .who{display:inline-block;background:#3b82f6;color:#fff;font-size:11px;padding:2px 8px;border-radius:8px;margin-bottom:8px;font-weight:600}
-.script-card .copy-hint{font-size:11px;color:var(--gray-400);margin-top:8px;text-align:right}
-
 .flow{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0;align-items:flex-start}
 .flow-step{flex:1;min-width:120px;background:var(--blue-light);border-radius:var(--radius-lg);padding:20px 16px;text-align:center;position:relative}
 .flow-step .fs-num{width:28px;height:28px;background:#1e40af;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-bottom:8px}
@@ -80,7 +56,14 @@ tbody tr:hover{background:#eff6ff}
 .flow-step .fs-time{font-size:11px;color:var(--gray-400);margin-top:4px}
 .flow-step.highlight-step{background:#dbeafe;border:2px solid #3b82f6}
 .flow-arrow{display:flex;align-items:center;font-size:20px;color:#3b82f6;flex-shrink:0;padding-top:20px}
-
+.script-card{background:var(--blue-light);border:1px solid #bfdbfe;border-radius:var(--radius-lg);padding:24px;margin:20px 0;position:relative}
+.script-card .scene-tag{display:inline-block;background:#1e40af;color:#fff;font-size:12px;font-weight:700;padding:4px 14px;border-radius:14px;margin-bottom:12px}
+.script-card .scene-tag.green{background:var(--green)}
+.script-card .scene-tag.amber{background:var(--amber)}
+.script-card .context{font-size:13px;color:var(--gray-600);margin-bottom:12px;font-style:italic}
+.script-card .script-box{background:var(--white);border-left:4px solid #3b82f6;border-radius:0 var(--radius) var(--radius) 0;padding:16px 20px;font-size:14px;line-height:1.9;color:var(--gray-800);position:relative}
+.script-card .script-box .who{display:inline-block;background:#3b82f6;color:#fff;font-size:11px;padding:2px 8px;border-radius:8px;margin-bottom:8px;font-weight:600}
+.script-card .copy-hint{font-size:11px;color:var(--gray-400);margin-top:8px;text-align:right}
 .alert{border-radius:var(--radius-lg);padding:20px 24px;margin:20px 0;font-size:14px;line-height:1.8;display:flex;gap:12px}
 .alert .alert-icon{font-size:20px;flex-shrink:0}
 .alert.danger{background:var(--red-light);border:1px solid #fecaca;color:#7f1d1d}
@@ -88,18 +71,15 @@ tbody tr:hover{background:#eff6ff}
 .alert.info{background:var(--blue-light);border:1px solid #bfdbfe;color:#1e3a5f}
 .alert.warn{background:var(--warm-bg);border:1px solid #fde68a;color:#78350f}
 .alert.purple{background:var(--purple-light);border:1px solid #ddd6fe;color:#3b0764}
-
 .model-cards{display:flex;gap:20px;flex-wrap:wrap;margin:24px 0}
 .model-card{flex:1;min-width:200px;background:var(--blue-light);border:1px solid #bfdbfe;border-radius:var(--radius-lg);padding:24px;text-align:center}
 .model-card .role{font-size:22px;font-weight:700;color:#1e3a5f;margin-bottom:4px}
 .model-card .want{font-size:13px;color:var(--gray-600);margin:12px 0 8px;text-transform:uppercase;letter-spacing:.06em}
 .model-card .item{font-size:13px;color:var(--gray-700);padding:3px 0}
 .model-card.lead{background:linear-gradient(135deg,#dbeafe,#93c5fd);border-color:#3b82f6}
-
 .checklist{list-style:none;margin:16px 0}
 .checklist li{padding:10px 16px 10px 36px;position:relative;border-bottom:1px solid var(--gray-100);font-size:14px}
 .checklist li::before{content:'☐';position:absolute;left:8px;color:#3b82f6;font-size:16px;font-weight:700}
-
 .badge{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:8px;vertical-align:middle;margin:0 2px}
 .badge.red{background:#fecaca;color:#991b1b}
 .badge.green{background:#a7f3d0;color:#065f46}
@@ -108,54 +88,50 @@ tbody tr:hover{background:#eff6ff}
 .badge.purple{background:#ddd6fe;color:#5b21b6}
 .highlight{background:linear-gradient(180deg,transparent 60%,#bfdbfe 60%);padding:0 2px}
 strong{color:#1e3a5f}
-
+.followup-table td:first-child{font-weight:700;white-space:nowrap;color:#1e40af;width:90px}
+.followup-table td:last-child{color:var(--gray-700)}
 .sidebar{position:fixed;right:max(16px,calc((100vw - 860px)/2 - 180px));top:50%;transform:translateY(-50%);z-index:100;display:flex;flex-direction:column;gap:2px;max-height:70vh;overflow-y:auto}
 .sidebar a{display:block;font-size:11px;color:var(--gray-400);text-decoration:none;padding:5px 10px;border-radius:6px;white-space:nowrap;transition:all .15s;border-left:2px solid transparent}
 .sidebar a:hover{color:#1e40af;background:var(--blue-light);border-left-color:#3b82f6}
 .sidebar a.active{color:#1e40af;font-weight:700;background:var(--blue-light);border-left-color:#1e40af}
-
 @media(max-width:1200px){.sidebar{display:none}}
 @media(max-width:640px){
-  .cover h1{font-size:28px}
-  .cover .subtitle{font-size:15px}
-  .section{padding:24px 16px}
-  .flow{flex-direction:column}
-  .flow-arrow{transform:rotate(90deg);justify-content:center;padding-top:0}
+  .cover h1{font-size:28px}.cover .subtitle{font-size:15px}.section{padding:24px 16px}
+  .flow{flex-direction:column}.flow-arrow{transform:rotate(90deg);justify-content:center;padding-top:0}
   .model-cards{flex-direction:column}
 }
 @media print{
-  body{background:#fff;font-size:13px}
-  .cover{padding:40px 30px 30px}
-  .cover h1{font-size:32px}
-  .container{max-width:100%;padding:0}
-  .section{box-shadow:none;border:1px solid #ddd;break-inside:avoid;padding:28px;margin-bottom:16px}
+  body{background:#fff;font-size:13px}.cover{padding:40px 30px 30px}.cover h1{font-size:32px}
+  .container{max-width:100%;padding:0}.section{box-shadow:none;border:1px solid #ddd;break-inside:avoid;padding:28px;margin-bottom:16px}
 }
 </style>
 </head>
 <body>
 
-<!-- COVER -->
 <div class="cover">
-  <div class="tag">兰奉诺组 · 澳新团队 · 27S1 打法</div>
+  <div class="tag">范文轩 · 澳新团队 · 27S1 打法</div>
   <h1>27S1 学期打法</h1>
   <div class="subtitle">提前布局 → 渠道铺量 → 锁定订单 → 持续转化</div>
   <div class="meta">
     <span>📅 2026-07-28</span>
-    <span>📌 V1.0</span>
+    <span>📌 V2.0</span>
     <span>🎯 目标学期: 2027 Semester 1</span>
-    <span>🪖 兰奉诺组</span>
+    <span>🪖 范文轩</span>
   </div>
 </div>
 
 <div class="container">
 
-<!-- SIDEBAR -->
 <nav class="sidebar">
   <a href="#timeline">📅 时间轴</a>
+  <a href="#new-apt">🏢 新开公寓运营</a>
   <a href="#push">🎯 Push收表</a>
+  <a href="#nov-followup">🎓 11月语言班回访</a>
+  <a href="#lead-sop">📋 商机SOP跟进</a>
   <a href="#followup">📞 商机回访</a>
   <a href="#marketing">📱 投流与运营</a>
   <a href="#supply">🏘 供应链挖掘</a>
+  <a href="#training">📚 培训体系</a>
   <a href="#scripts">💬 话术包</a>
   <a href="#checklist">✅ 自检清单</a>
   <a href="#quick-ref">🗂 速查卡</a>
@@ -165,32 +141,28 @@ strong{color:#1e3a5f}
 <div class="section" id="timeline" style="border-left:4px solid #2563eb">
   <h2><span class="icon">📅</span> 一、27S1 作战时间轴</h2>
   <div class="section-desc"><strong>27S1 = 2027年第一学期（2月开学）。从现在开始布局，10月进入高峰期。</strong></div>
-
   <div class="timeline">
     <div class="tl-step">
       <div class="dot">1</div>
       <span class="time-badge">2026年7-8月 · 蓄力期</span>
-      <h4>供应链建设 + 内容储备</h4>
-      <p><strong>核心动作：</strong>① 挖掘布里斯班和珀斯新社会房源，建立合作；② 数字化照片库积累（微盘分类整理，按公寓/户型归档）；③ 小红书内容矩阵搭建（每个顾问每周至少2篇）；④ 投流账户优化，测试投放策略。</p>
-      <p style="margin-top:8px"><strong>目标：</strong>房源池 ≥ 50套可推社会房源；照片库 ≥ 200张高质量实拍。</p>
+      <h4>供应链建设 + 内容储备 + 27S1房源运营</h4>
+      <p><strong>核心动作：</strong>① 挖掘布里斯班和珀斯新社会房源，建立合作；② 数字化照片库积累（微盘分类整理，按公寓/户型归档）；③ 小红书内容矩阵搭建（原创笔记每周每人2篇，主管验收）；④ 运营目前已开放的27S1房源——及时通知老商机，第一时间推送给在途客户。</p>
+      <p style="margin-top:8px"><strong>目标：</strong>房源池 ≥ 50套可推社会房源；照片库 ≥ 200张高质量实拍；27S1已开放房源100%触达老商机。</p>
     </div>
-
     <div class="tl-step">
       <div class="dot">2</div>
       <span class="time-badge">2026年9-10月 · 预热期</span>
-      <h4>早鸟活动 + 渠道铺量</h4>
-      <p><strong>核心动作：</strong>① 27S1房源开放后第一时间通知所有老商机；② 推出早鸟优惠（如¥66抵¥1000），针对未定校学生做无责占位；③ 渠道顾问同步拉群，扩大商机入口；④ 每天验收投流+小红书截图。</p>
-      <p style="margin-top:8px"><strong>目标：</strong>早鸟预订单 ≥ 15单；新增商机 ≥ 200个。</p>
+      <h4>渠道铺量 + 11月语言班预热</h4>
+      <p><strong>核心动作：</strong>① 27S1房源逐步开放后第一时间通知所有老商机；② 渠道顾问同步拉群，扩大商机入口；③ 每天验收投流+小红书截图；④ <strong>重点：11月语言班已订房客户回访</strong>——这些学生已确定来澳，27S1会换校区或升级房型，是最容易被忽略的精准商机。</p>
+      <p style="margin-top:8px"><strong>目标：</strong>新增商机 ≥ 200个；11月语言班回访覆盖率 ≥ 90%。</p>
     </div>
-
     <div class="tl-step">
       <div class="dot">3</div>
       <span class="time-badge">2026年11-12月 · 冲刺期</span>
       <h4>大回访 + 圣诞攻势</h4>
       <p><strong>核心动作：</strong>① 11月启动全量商机大回访（覆盖5月-11月所有未订房商机）；② 针对已下单未付款的做支付push（退订政策+限时优惠）；③ 圣诞前做一轮"节前锁定"push（节后涨价预期）；④ 12月底做年度数据复盘。</p>
-      <p style="margin-top:8px"><strong>目标：</strong>回访覆盖率 ≥ 80%；支付转化率 ≥ 30%。</p>
+      <p style="margin-top:8px"><strong>目标：</strong>回访覆盖率 ≥ 80%；支付转化率 ≥ 40%。</p>
     </div>
-
     <div class="tl-step">
       <div class="dot">4</div>
       <span class="time-badge">2027年1月 · 决战期</span>
@@ -201,24 +173,56 @@ strong{color:#1e3a5f}
   </div>
 </div>
 
-<!-- ═══════════ 二、Push收表 ═══════════ -->
-<div class="section" id="push">
-  <h2><span class="icon">🎯</span> 二、Push 收表体系</h2>
-  <div class="section-desc"><strong>收表 = 让学生下单占位。不付款也是胜利——先把订单握在手里。</strong></div>
+<!-- ═══════════ 二、新开公寓运营 ═══════════ -->
+<div class="section" id="new-apt" style="border-left:4px solid var(--green)">
+  <h2><span class="icon">🏢</span> 二、新开公寓应干什么</h2>
+  <div class="section-desc"><strong>每新开一个公寓/区域，按以下6步标准流程启动运营。不能只挂链接等着学生来问。</strong></div>
 
-  <h3>2.1 ¥66 订单收表 <span class="badge amber">蓄客利器</span></h3>
+  <h3>1. 运营 <span class="badge green">持续</span></h3>
   <table>
-    <thead><tr><th>要素</th><th>内容</th></tr></thead>
+    <thead><tr><th>项目</th><th>动作</th><th>具体细节</th></tr></thead>
     <tbody>
-      <tr><td><strong>目标人群</strong></td><td>未定校、不了解布里斯班、还在观望的学生</td></tr>
-      <tr><td><strong>核心卖点</strong></td><td>「¥66抵¥1000，届时不订可无责全额退款——先把优惠占住，怎么都不亏」</td></tr>
-      <tr><td><strong>推送时机</strong></td><td>学生表示"还在看""没确定学校"时立刻推送</td></tr>
-      <tr><td><strong>27S1目标</strong></td><td>¥66订单 ≥ 15个，其中后续转正式订单 ≥ 5个</td></tr>
-      <tr><td><strong>话术要点</strong></td><td>强调「无责退款」「占位不亏」「优惠限时限量」三个锚点。不push学生做决定，只push学生占便宜。</td></tr>
+      <tr><td><strong>小红书</strong></td><td>每周每人2篇原创笔记</td><td>必须是原创，主管验收。周五汇报团队运营情况（不要自欺欺人）</td></tr>
+      <tr><td><strong>抖音/视频号</strong></td><td>跟着小红书同步发</td><td>验收—主管验收。周五汇报附顾问发布截图</td></tr>
+      <tr><td><strong>朋友圈</strong></td><td>每日运营</td><td>周五汇总：小红书全员发布完毕 + 朋友圈/抖音/视频号每日运营完毕（附截图）+ 网推素材每天在提供</td></tr>
+      <tr><td><strong>对接网推</strong></td><td>给网推同事提供素材</td><td>沟通素材注意事项和具体细节，确保推广内容准确</td></tr>
+      <tr><td><strong>对接渠道</strong></td><td>提供素材+安排扩散+验收</td><td>给渠道同事素材→安排扩散→验收结果</td></tr>
     </tbody>
   </table>
 
-  <h3>2.2 正常收表 <span class="badge green">主力转化</span></h3>
+  <h3>2. 培训 <span class="badge amber">关键</span></h3>
+  <table>
+    <thead><tr><th>培训项</th><th>内容</th></tr></thead>
+    <tbody>
+      <tr><td><strong>主推话术培训</strong></td><td>「考虑一下」「觉得远」「价格高」等常见异议怎么洗——汇总培训+角色扮演+考试</td></tr>
+      <tr><td><strong>算账培训</strong></td><td>参考模板：公寓xxx澳币优惠 + 异乡好居返现xxx澳币 + 种草100元 + 入住实拍100元 + 助力奖品100元，叠加≈xxx元。必须能一口算出来。</td></tr>
+      <tr><td><strong>优惠/卖点/优势</strong></td><td>培训后必须考试，不合格重新培训</td></tr>
+    </tbody>
+  </table>
+
+  <h3>3. 回访 · 4. 分享 · 5. 早会 · 6. SPY</h3>
+  <table>
+    <thead><tr><th>环节</th><th>内容</th></tr></thead>
+    <tbody>
+      <tr><td><strong>回访</strong></td><td>针对该公寓对应的老商机做精准回访，推送新房源信息</td></tr>
+      <tr><td><strong>分享</strong></td><td>成单后第一时间在团队分享：怎么推的、怎么洗异议的、怎么锁单的</td></tr>
+      <tr><td><strong>早会</strong></td><td>每天早会总结前一天经验，简短高效（10分钟以内）</td></tr>
+      <tr><td><strong>SPY同行</strong></td><td>每周1次竞对调研：竞对该公寓的推广话术/价格策略/优惠力度。动态调整我方策略</td></tr>
+    </tbody>
+  </table>
+
+  <div class="alert success">
+    <span class="alert-icon">💡</span>
+    <div><strong>核心原则：</strong>新开公寓不是"挂上去等问"。运营（内容+渠道）→ 培训（话术+算账）→ 回访（精准推送）→ 早会（经验沉淀）→ SPY（竞对调整），五个环节缺一不可。</div>
+  </div>
+</div>
+
+<!-- ═══════════ 三、Push收表 ═══════════ -->
+<div class="section" id="push">
+  <h2><span class="icon">🎯</span> 三、Push 收表体系</h2>
+  <div class="section-desc"><strong>收表 = 让学生下单占位。不付款也是胜利——先把订单握在手里。</strong></div>
+
+  <h3>正常收表 <span class="badge green">主力转化</span></h3>
   <table>
     <thead><tr><th>要素</th><th>内容</th></tr></thead>
     <tbody>
@@ -236,12 +240,130 @@ strong{color:#1e3a5f}
   </div>
 </div>
 
-<!-- ═══════════ 三、商机回访 ═══════════ -->
+<!-- ═══════════ 四、11月语言班回访 ═══════════ -->
+<div class="section" id="nov-followup" style="border-left:4px solid var(--amber)">
+  <h2><span class="icon">🎓</span> 四、11月语言班已订房客户回访</h2>
+  <div class="section-desc"><strong>11月语言班的学生已经确定来澳、已经订过房（信任基础）。他们27S1大概率会换校区或升级房型——是最容易被忽略的精准商机。</strong></div>
+
+  <h3>为什么11月语言班客户是黄金商机？</h3>
+  <table>
+    <thead><tr><th>优势</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td><strong>已确定来澳</strong></td><td>跟"还在等offer"的学生不同，语言班学生100%会来</td></tr>
+      <tr><td><strong>有信任基础</strong></td><td>之前已经通过我们订过房，对我们平台有信任</td></tr>
+      <tr><td><strong>有换房需求</strong></td><td>语言班结束后（27S1开学前）大概率需要换到大学附近的长期公寓</td></tr>
+      <tr><td><strong>竞争少</strong></td><td>大部分顾问盯着新商机，很少有人主动回访已订客户——你的竞争少</td></tr>
+    </tbody>
+  </table>
+
+  <h3>回访节奏</h3>
+  <table>
+    <thead><tr><th>时间节点</th><th>回访动作</th><th>话术要点</th></tr></thead>
+    <tbody>
+      <tr><td><span class="badge blue">9月</span></td><td>首次触达：确认语言班入学顺利+询问27S1安排</td><td>「语言班开学了吧？27S1的大学确定了吗？房源刚开始放，可以先帮你看看～」</td></tr>
+      <tr><td><span class="badge blue">10月</span></td><td>推送27S1房源：根据语言班校区匹配大学附近公寓</td><td>「按你现在的语言班位置，27S1去[大学]的话，这几个公寓步行就能到——先看看？」</td></tr>
+      <tr><td><span class="badge blue">11月</span></td><td>正式锁房：优惠时效+房源紧张push</td><td>「现在27S1好楼层已经不多了，先下单占位不付款，不合适随时退」</td></tr>
+      <tr><td><span class="badge blue">12月</span></td><td>未成交的二次跟进：换房源/换角度</td><td>如果上次没成交，换一个公寓/区域重新推——不要重复推同一个</td></tr>
+    </tbody>
+  </table>
+
+  <div class="script-card">
+    <span class="scene-tag">11月语言班回访话术</span>
+    <div class="context">首次触达——确认近况+挖27S1需求。</div>
+    <div class="script-box">
+      <span class="who">💬 发给学生</span><br><br>
+      [学生名]好！语言班开学了吧，一切顺利吗？👋<br><br>
+      刚好27S1的房源最近开始放了，想起来你语言班结束后要去大学那边嘛——<strong>你27S1是去哪个大学？</strong>我帮你按校区提前匹配一下附近的公寓，先看看位置和价格，心里有个数。<br><br>
+      现在刚开始放房，优惠力度比较大，先了解起来也不亏～
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ 五、商机SOP跟进计划 ═══════════ -->
+<div class="section" id="lead-sop" style="border-left:4px solid var(--red)">
+  <h2><span class="icon">📋</span> 五、商机SOP跟进计划</h2>
+  <div class="section-desc"><strong>商机创建之后必须按以下时间节点跟进。每漏一个节点，转化概率对折。这是最低标准，不是可选项。</strong></div>
+
+  <table class="followup-table">
+    <thead><tr><th>节点</th><th>时间</th><th>动作</th><th>话术方向</th><th>备注</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><span class="badge red">Day 1</span></td>
+        <td>创建当天</td>
+        <td>首次响应 + 需求挖掘</td>
+        <td>「你好～你大概什么时间过来？预算怎么样？」</td>
+        <td><strong>5分钟内响应</strong>。只问2个问题（入住时间+预算）</td>
+      </tr>
+      <tr>
+        <td><span class="badge amber">Day 2</span></td>
+        <td>第2天</td>
+        <td>发匹配房源 + 铺垫价值</td>
+        <td>「帮你匹配了[公寓]的[房型]，你看这个位置和价格合适吗？」</td>
+        <td>1-2个房源，附照片。<strong>先铺垫，不锁房</strong></td>
+      </tr>
+      <tr>
+        <td><span class="badge blue">Day 3</span></td>
+        <td>第3天</td>
+        <td>邀请锁房 + 优惠push</td>
+        <td>「这个优惠今天有效，先帮你锁了？不用付钱，不合适随时退」</td>
+        <td>第一次正式锁房邀请。<strong>必须带退出路径</strong></td>
+      </tr>
+      <tr>
+        <td><span class="badge blue">Day 5</span></td>
+        <td>第5天</td>
+        <td>二次跟进：换角度/换房源</td>
+        <td>「上次那个如果位置不太合适，我又看了个[XX]的也不错」</td>
+        <td><strong>不要重复推同一个房源</strong>。换公寓/换区域/换角度</td>
+      </tr>
+      <tr>
+        <td><span class="badge blue">Day 7</span></td>
+        <td>第7天</td>
+        <td>价值追加 + 稀缺push</td>
+        <td>「这个户型整栋楼就剩[X]间了，上周同户型两天就没了」</td>
+        <td>用稀缺+紧迫感。<strong>不编造假信息</strong></td>
+      </tr>
+      <tr>
+        <td><span class="badge purple">Day 10</span></td>
+        <td>第10天</td>
+        <td>换内容触达</td>
+        <td>发一条行业资讯/租房攻略/城市介绍（不推销）</td>
+        <td>展示专业度，建立长期信任。<strong>不推销</strong></td>
+      </tr>
+      <tr>
+        <td><span class="badge purple">Day 30</span></td>
+        <td>第30天</td>
+        <td>月度回访 + 新信息</td>
+        <td>「最近有几套新上的房源，价格比之前便宜了不少，发你看看？」</td>
+        <td>必须有<strong>新的信息</strong>给到学生——新房源/新优惠/新政策</td>
+      </tr>
+      <tr>
+        <td><span class="badge" style="background:#ddd6fe;color:#5b21b6">Day 60</span></td>
+        <td>第60天</td>
+        <td>季度回访 + 长期关怀</td>
+        <td>轻松问候 + 最新房源快讯。如果还是不回 → 转入13579序列</td>
+        <td>如果60天仍不回，降为<strong>低优先级</strong>，按季度触达即可</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="alert danger" style="margin-top:20px">
+    <span class="alert-icon">⚠️</span>
+    <div><strong>铁律：</strong>Day 1-3 不跟进 = 80%丢单。"我忘了"/"太忙了"不是理由。CRM设置自动提醒，每个节点系统自动弹任务。</div>
+  </div>
+
+  <h3>商机不回复时的切换策略</h3>
+  <div class="alert warn">
+    <span class="alert-icon">🔄</span>
+    <div><strong>每次跟进换一个角度：</strong>第1次推位置 → 第2次推价格 → 第3次推稀缺 → 第4次推攻略 → 第5次推新优惠。<strong>绝不连续两次发同样的内容。</strong>如果客户中间回复了，立刻切回正常对话，不再继续序列。</div>
+  </div>
+</div>
+
+<!-- ═══════════ 六、商机回访 ═══════════ -->
 <div class="section" id="followup">
-  <h2><span class="icon">📞</span> 三、商机回访体系</h2>
+  <h2><span class="icon">📞</span> 六、商机回访体系</h2>
   <div class="section-desc"><strong>每季度一次全量回访。沉默商机 ≠ 死商机——换季、换房源、换优惠，总有激活时机。</strong></div>
 
-  <h3>3.1 回访节奏</h3>
+  <h3>回访节奏</h3>
   <table>
     <thead><tr><th>时间</th><th>回访范围</th><th>策略</th></tr></thead>
     <tbody>
@@ -251,7 +373,7 @@ strong{color:#1e3a5f}
     </tbody>
   </table>
 
-  <h3>3.2 回访话术模板</h3>
+  <h3>回访话术模板</h3>
   <div class="script-card">
     <span class="scene-tag">回访激活</span>
     <div class="context">针对沉默超过1个月的商机。不要问"考虑得怎么样"——给新信息。</div>
@@ -279,10 +401,10 @@ strong{color:#1e3a5f}
   </div>
 </div>
 
-<!-- ═══════════ 四、投流与运营 ═══════════ -->
+<!-- ═══════════ 七、投流与运营 ═══════════ -->
 <div class="section" id="marketing" style="border-left:4px solid var(--purple)">
-  <h2><span class="icon">📱</span> 四、投流与小红书运营</h2>
-  <div class="section-desc"><strong>每天验收，双倍追量。投流不够 → 小红书翻倍。</strong></div>
+  <h2><span class="icon">📱</span> 七、投流与小红书运营</h2>
+  <div class="section-desc"><strong>每天验收，双倍追量。投流不够 → 小红书翻倍。周五汇报团队运营情况。</strong></div>
 
   <div class="model-cards">
     <div class="model-card">
@@ -295,10 +417,9 @@ strong{color:#1e3a5f}
     </div>
     <div class="model-card">
       <div class="role">📕 小红书</div>
-      <div class="want">每顾问 2篇/周</div>
+      <div class="want">每顾问 2篇原创/周</div>
       <div class="item">内容类型：房源实拍/租房攻略</div>
-      <div class="item">用微盘数字化照片</div>
-      <div class="item">挂合作房源信息引流</div>
+      <div class="item">必须是原创，主管验收</div>
       <div class="item">未达标 → 隔天翻倍</div>
     </div>
     <div class="model-card lead">
@@ -313,10 +434,9 @@ strong{color:#1e3a5f}
 
   <div class="alert warn">
     <span class="alert-icon">⚠️</span>
-    <div><strong>验收规则：</strong>每天晚上群内验收投流截图 + 小红书发布截图。投流数据不达标的，隔天小红书发布量翻倍作为补偿。每周一复盘上周数据，调整投放策略。</div>
+    <div><strong>验收规则：</strong>每天晚上群内验收投流截图 + 小红书发布截图。周五汇报模板：小红书全员发布完毕 + 朋友圈/抖音/视频号每日运营完毕(附截图) + 网推素材每天在提供。投流数据不达标的，隔天小红书发布量翻倍作为补偿。每周一复盘上周数据。</div>
   </div>
 
-  <h3>社交媒体引流→转化路径</h3>
   <div class="flow">
     <div class="flow-step"><div class="fs-num">1</div><div class="fs-who">小红书/投流</div><div class="fs-act">曝光引流</div></div>
     <div class="flow-arrow">→</div>
@@ -330,19 +450,16 @@ strong{color:#1e3a5f}
   </div>
 </div>
 
-<!-- ═══════════ 五、供应链挖掘 ═══════════ -->
+<!-- ═══════════ 八、供应链挖掘 ═══════════ -->
 <div class="section" id="supply" style="border-left:4px solid var(--green)">
-  <h2><span class="icon">🏘</span> 五、供应链挖掘</h2>
+  <h2><span class="icon">🏘</span> 八、供应链挖掘</h2>
   <div class="section-desc"><strong>社会房源 = 天然稀缺 = 推单利器。一栋楼一个户型基本就一间。</strong></div>
-
   <div class="model-cards">
     <div class="model-card">
       <div class="role">🏙 布里斯班</div>
       <div class="want">重点挖掘区域</div>
-      <div class="item">South Brisbane</div>
-      <div class="item">West End</div>
-      <div class="item">Toowong / Taringa</div>
-      <div class="item">St Lucia</div>
+      <div class="item">South Brisbane / West End</div>
+      <div class="item">Toowong / Taringa / St Lucia</div>
       <div class="item">Brisbane City</div>
     </div>
     <div class="model-card">
@@ -350,64 +467,62 @@ strong{color:#1e3a5f}
       <div class="want">新兴市场</div>
       <div class="item">Crawley / Nedlands (UWA)</div>
       <div class="item">Bentley (Curtin)</div>
-      <div class="item">Perth CBD</div>
-      <div class="item">East Perth</div>
-      <div class="item">Murdoch</div>
+      <div class="item">Perth CBD / East Perth</div>
     </div>
   </div>
-
-  <h3>挖掘流程</h3>
   <div class="flow">
-    <div class="flow-step"><div class="fs-num">1</div><div class="fs-act">realestate.com.au 搜索目标区域</div></div>
+    <div class="flow-step"><div class="fs-num">1</div><div class="fs-act">realestate.com.au 搜索</div></div>
     <div class="flow-arrow">→</div>
     <div class="flow-step"><div class="fs-num">2</div><div class="fs-act">联系中介建立合作</div></div>
     <div class="flow-arrow">→</div>
     <div class="flow-step"><div class="fs-num">3</div><div class="fs-act">获取高质量照片</div></div>
     <div class="flow-arrow">→</div>
-    <div class="flow-step"><div class="fs-num">4</div><div class="fs-act">用照片引流到合作房源</div></div>
+    <div class="flow-step"><div class="fs-num">4</div><div class="fs-act">照片引流到合作房源</div></div>
     <div class="flow-arrow">→</div>
     <div class="flow-step highlight-step"><div class="fs-num">5</div><div class="fs-act">引导下单合作房源</div></div>
   </div>
-
   <div class="alert success">
     <span class="alert-icon">💡</span>
-    <div><strong>关键策略：</strong>用社会房源的高颜值照片吸引学生咨询（小红书/朋友圈/投流），咨询之后引导到咱们的合作房源。社会房源照片 = 引流钩子；合作房源 = 转化终点。</div>
+    <div><strong>关键策略：</strong>用社会房源的高颜值照片吸引学生咨询，咨询之后引导到合作房源。社会房源照片 = 引流钩子；合作房源 = 转化终点。</div>
   </div>
 </div>
 
-<!-- ═══════════ 六、话术包 ═══════════ -->
+<!-- ═══════════ 九、培训体系 ═══════════ -->
+<div class="section" id="training" style="border-left:4px solid var(--amber)">
+  <h2><span class="icon">📚</span> 九、培训体系</h2>
+  <div class="section-desc"><strong>培训后必须考试，不合格重新培训。不是"讲过就行"，是"会了才行"。</strong></div>
+
+  <h3>三大培训模块</h3>
+  <table>
+    <thead><tr><th>模块</th><th>内容</th><th>考核方式</th></tr></thead>
+    <tbody>
+      <tr><td><strong>主推话术</strong></td><td>「考虑一下」「觉得远」「价格高」「等offer」「家长不同意」——每个异议的标准应答。角色扮演：一人演学生，一人演顾问</td><td>模拟推荐场景，主管评分</td></tr>
+      <tr><td><strong>算账</strong></td><td>公寓优惠 + 异乡好居返现 + 种草100 + 入住实拍100 + 助力奖品100 = 总价值XXX元。必须一口算出来，不能现场翻资料</td><td>随机出题，5秒内报出优惠总额</td></tr>
+      <tr><td><strong>卖点卡</strong></td><td>每公寓一页卖点卡：位置/交通/性价比/安全性/适合人群。2周1次快闪培训（30分钟）</td><td>随机抽问，答错重训</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ═══════════ 十、话术包 ═══════════ -->
 <div class="section" id="scripts">
-  <h2><span class="icon">💬</span> 六、27S1 专属话术包</h2>
+  <h2><span class="icon">💬</span> 十、27S1 专属话术包</h2>
   <div class="section-desc"><strong>先铺垫价值 → 再邀请锁房。每条锁房话术必须带「不用付钱」「不合适随时退」。</strong></div>
 
   <div class="script-card">
-    <span class="scene-tag green">场景一：S1早鸟锁定（面向未定校学生）</span>
-    <div class="context">学生说"还没确定学校""还在等offer"——推送¥66活动。</div>
-    <div class="script-box">
-      <span class="who">💬 发给学生</span><br><br>
-      理解！现在确实还早，很多同学都在等offer～<br><br>
-      不过有个<strong>27S1的早鸟优惠</strong>你可以先占一下：<strong>¥66抵¥1000</strong>，不限学校和公寓，最后不订的话<strong>全额退款</strong>，一分钱不损失。<br><br>
-      主要原因是S1房源刚开始放，现在是优惠力度最大的时候，后面临近开学价格只涨不降。先花66占个位，相当于给自己锁定一个<strong>最低价保障</strong>——到时候offer下来要订，这个优惠已经在了；不订的话66随时退。<br><br>
-      怎么算都不亏，要不先占一个？我帮你操作～
-    </div>
-  </div>
-
-  <div class="script-card">
-    <span class="scene-tag">场景二：标准锁房（已定校学生）</span>
+    <span class="scene-tag green">场景一：标准锁房（已定校学生）</span>
     <div class="context">学生已确定学校，对比房源中。先铺垫再锁房。</div>
     <div class="script-box">
       <span class="who">💬 发给学生</span><br><br>
       帮你匹配了 <strong>[公寓名] 的 [房型]</strong>👇<br>
       📍 步行到[学校] [X]分钟<br>
       💰 <strong>$XXX/周</strong>（27S1早鸟价，比正常价低了$XX）<br>
-      🏠 [房型特征：独立卫浴/朝北/包bill]<br>
-      🎁 优惠：<strong>27S1早鸟优惠，限时¥66抵¥1000</strong><br><br>
+      🏠 [房型特征：独立卫浴/朝北/包bill]<br><br>
       <strong>先帮你免费锁了？</strong>不用付钱，就是把优惠和房间占住。不合适随时退，没任何损失。主要是S1刚开始放房，早锁早踏实～
     </div>
   </div>
 
   <div class="script-card">
-    <span class="scene-tag amber">场景三：社会房源引流→合作房源转化</span>
+    <span class="scene-tag amber">场景二：社会房源引流→合作房源转化</span>
     <div class="context">学生被社会房源照片吸引来咨询。先介绍社会房源建立信任，再自然引导到合作房源。</div>
     <div class="script-box">
       <span class="who">💬 发给学生</span><br><br>
@@ -422,7 +537,7 @@ strong{color:#1e3a5f}
   </div>
 
   <div class="script-card">
-    <span class="scene-tag">场景四：家长沟通</span>
+    <span class="scene-tag">场景三：家长沟通</span>
     <div class="context">家长参与决策。需要更详细的信息+安全感。</div>
     <div class="script-box">
       <span class="who">💬 发给家长</span><br><br>
@@ -432,75 +547,99 @@ strong{color:#1e3a5f}
       🔒 安全：24小时安保+门禁，只有学生能进<br>
       💰 费用：$XXX/周，包水电网，没有隐藏费用<br>
       🛡️ 保障：支持 No Visa No Pay——签证没下来全额退款，没有任何风险<br><br>
-      现在27S1有早鸟优惠，¥66可以先锁定这个价格和房间。不订全额退，没有任何损失。您看需要帮孩子先占个位吗？
+      现在27S1刚开始放房，可以先帮孩子占个位，不合适再调。您看需要先了解一下吗？
+    </div>
+  </div>
+
+  <div class="script-card">
+    <span class="scene-tag green">场景四：学生嫌贵/在比价</span>
+    <div class="context">学生说"有点贵""XX公寓更便宜"——好信号，他在认真考虑。</div>
+    <div class="script-box">
+      <span class="who">💬 发给学生</span><br><br>
+      理解，多比较是对的👍<br><br>
+      这个公寓现在这个价格其实是因为<strong>[优惠原因，如开学季活动/新客户优惠]</strong>，原价是$XXX。而且它包含<strong>[附加值：水电网/健身房/等]</strong>，算下来其实比那些看起来便宜但不包的公寓划算。<br><br>
+      另外我们平台还有<strong>返现+种草+实拍奖励</strong>，叠加起来再便宜差不多$XXX。你继续比别的，我先帮你锁着？免费的，不合适扔了就行，怎么着都不亏。
+    </div>
+  </div>
+
+  <div class="script-card">
+    <span class="scene-tag">场景五：学生拖延/再看看</span>
+    <div class="context">「我再看看」「不着急」「还要等别的offer」</div>
+    <div class="script-box">
+      <span class="who">💬 发给学生</span><br><br>
+      完全理解，多看几家是对的👍<br><br>
+      不过有个小建议——<strong>先锁一间保底</strong>，免费的，你该看别的继续看。主要是现在这个优惠确实不错，锁了之后你慢慢挑，<strong>有更好的随时换，这间还在当备选。</strong><br><br>
+      布里斯班这边高峰期好户型确实走得快，先锁不亏，放了也没损失。我1分钟帮你搞定～
     </div>
   </div>
 </div>
 
-<!-- ═══════════ 七、日常管理 ═══════════ -->
+<!-- ═══════════ 十一、自检清单 ═══════════ -->
 <div class="section" id="checklist">
-  <h2><span class="icon">✅</span> 七、自检清单</h2>
-  <div class="section-desc"><strong>兰奉诺组每日/每周例行检查项。组长每日巡视。</strong></div>
-
+  <h2><span class="icon">✅</span> 十一、自检清单</h2>
+  <div class="section-desc"><strong>每日/每周例行检查项。</strong></div>
   <h3>📅 每日检查</h3>
   <ul class="checklist">
     <li>检查团队聊天记录（CRM），纠正push节奏问题</li>
     <li>验收投流截图 + 小红书发布截图</li>
     <li>未付款订单跟进（退订政策 + 优惠时效push）</li>
     <li>当日新商机是否5分钟内响应</li>
-    <li>¥66活动推送量统计</li>
+    <li>商机SOP节点是否按时跟进（Day 1/2/3不能漏）</li>
   </ul>
-
   <h3>📊 每周检查</h3>
   <ul class="checklist">
     <li>周一复盘上周数据：收表数 / 支付数 / 流失数</li>
+    <li>周五汇报：小红书+朋友圈+抖音+视频号运营情况（附截图）</li>
     <li>检查微盘照片库更新情况</li>
     <li>评估小红书/投流 ROI，调整下周策略</li>
     <li>抽查顾问聊天记录（每人至少3段对话）</li>
     <li>盘点合作房源库存变化</li>
+    <li>竞对调研简报（SPY）群内共享</li>
   </ul>
-
   <h3>📈 月度检查</h3>
   <ul class="checklist">
     <li>月度数据复盘：收表 / 支付 / 转化率 / 流失率</li>
     <li>商机大回访执行情况</li>
+    <li>11月语言班客户回访进度</li>
     <li>新合作房源拓展进度</li>
-    <li>团队个人 KPI 完成情况</li>
+    <li>团队个人 KPI + 话术考试完成情况</li>
   </ul>
 </div>
 
-<!-- ═══════════ 八、速查卡 ═══════════ -->
+<!-- ═══════════ 十二、速查卡 ═══════════ -->
 <div class="section" id="quick-ref" style="border-left:4px solid var(--amber)">
-  <h2><span class="icon">🗂</span> 八、速查卡</h2>
-
+  <h2><span class="icon">🗂</span> 十二、速查卡</h2>
   <table>
     <thead><tr><th>项目</th><th>27S1 目标</th><th>关键动作</th></tr></thead>
     <tbody>
-      <tr><td><strong>¥66订单</strong></td><td>≥ 15单</td><td>未定校学生 → 无责退款 → 占位不亏</td></tr>
       <tr><td><strong>正常收表</strong></td><td>≥ 20单</td><td>先铺垫价值 → 退订政策 → 邀请锁房</td></tr>
       <tr><td><strong>支付转化</strong></td><td>≥ 40%</td><td>支付跟进 + 优惠时效push</td></tr>
-      <tr><td><strong>商机回访</strong></td><td>覆盖率 ≥ 80%</td><td>季度全量回访 + 13579跟进</td></tr>
-      <tr><td><strong>小红书</strong></td><td>每顾问 2篇/周</td><td>实拍照片 + 攻略内容 + 每天验收</td></tr>
+      <tr><td><strong>商机SOP</strong></td><td>Day1-7不遗漏</td><td>1/2/3/5/7/10/30/60天准时跟进</td></tr>
+      <tr><td><strong>11月语言班回访</strong></td><td>覆盖率 ≥ 90%</td><td>9月起每月触达，挖27S1需求</td></tr>
+      <tr><td><strong>商机大回访</strong></td><td>覆盖率 ≥ 80%</td><td>季度全量回访 + 13579跟进</td></tr>
+      <tr><td><strong>新开公寓运营</strong></td><td>6步标准流程</td><td>运营→培训→回访→分享→早会→SPY</td></tr>
+      <tr><td><strong>小红书</strong></td><td>每顾问 2篇原创/周</td><td>原创实拍 + 攻略 + 主管验收</td></tr>
       <tr><td><strong>投流</strong></td><td>日预算 ¥200-500</td><td>每晚验收截图，未达标翻倍</td></tr>
       <tr><td><strong>供应链</strong></td><td>布里斯班 + 珀斯 ≥ 30套</td><td>社会房源照片引流 → 合作房源转化</td></tr>
       <tr><td><strong>聊天检查</strong></td><td>每日巡视</td><td>纠正push节奏 + 每周抽查</td></tr>
+      <tr><td><strong>培训+考试</strong></td><td>话术/算账/卖点</td><td>培训后必考，不合格重训</td></tr>
     </tbody>
   </table>
 
   <div class="alert purple" style="margin-top:24px">
     <span class="alert-icon">🔑</span>
     <div><strong>27S1 vs 26S2 核心变化：</strong><br>
-    ① 新增<strong>珀斯</strong>供应链挖掘（西澳新兴市场）<br>
-    ② ¥66活动从10单提升到<strong>15单</strong>目标<br>
-    ③ 支付转化率目标从31%提升到<strong>40%</strong><br>
-    ④ 强调<strong>社会房源照片引流→合作房源转化</strong>的完整链路<br>
-    ⑤ 每个阶段新增<strong>数据复盘</strong>节点</div>
+    ① 新增<strong>珀斯</strong>供应链挖掘<br>
+    ② 新增<strong>11月语言班已订房客户回访</strong>（精准商机）<br>
+    ③ 新增<strong>商机SOP跟进计划</strong>（Day 1/2/3/5/7/10/30/60标准化）<br>
+    ④ 新增<strong>新开公寓6步运营标准流程</strong><br>
+    ⑤ 支付转化率目标从31%提升到<strong>40%</strong><br>
+    ⑥ 强调<strong>社会房源照片引流→合作房源转化</strong>的完整链路</div>
   </div>
 </div>
 
-<!-- FOOTER -->
 <div style="text-align:center;padding:40px 0 20px;color:var(--gray-400);font-size:12px">
-  <p>兰奉诺组 · 澳新团队 · 27S1 打法 · 仅供内部参考</p>
+  <p>范文轩 · 澳新团队 · 27S1 打法 · 仅供内部参考</p>
   <p style="margin-top:4px">更新于 2026-07-28</p>
 </div>
 
